@@ -1,10 +1,13 @@
 # Zepto App Review Analysis → Product Recommendation
 
 **App analyzed:** Zepto (Google Play, India)
-**Question:** What is the biggest user problem in this app, and what should the product team do about it?
+**Question:** What is the biggest user problem in this app and what should the product team do about it?
 
-## TL;DR
-Refunds and support is the biggest pain point in Zepto's November 2026 reviews: 26% of 2,861 reviews mention it, 91% of those are 1-star, and it appears in 41% of all 1-star reviews. It stayed at about 25–26% in every full week of the month. Reading the reviews shows the problem is the resolution process (rejected claims, no human to talk to), not just the item mistakes themselves. I recommend a one-tap, photo-based issue flow with instant decisions on small claims, an honest refund tracker and a human escalation option.
+## Summary
+Zepto's November 2026 reviews are full of complaints about refunds and support. It comes up in about 1 in 4 reviews (742 of 2,861) and in 41% of all 1-star reviews, and it stayed at 25-26% in every full week of the month, so it isn't just one bad week. From what I read, people are upset less about the mistake itself (a missing or damaged item) and more about what happens next: claims that get rejected and no real person to talk to. I'd fix this with a simple photo-based issue report, instant refunds on small claims, a refund tracker, and an easy way to reach a human.
+
+## Why I picked Zepto
+We use Zepto almost every day at home, and we run into problems with it fairly often. That made me curious whether other people were having the same issues, so I used their reviews to find out what goes wrong most, instead of relying only on my own experience.
 
 ## What's in this folder
 | File | What it is |
@@ -51,4 +54,4 @@ python3 refund_subthemes.py             # run after the notebook
 The date window is set by `START` and `END` in the first notebook cell. Reviews are cached in `data/raw_reviews.csv` after the first run. Delete that file to fetch fresh reviews.
 
 ## Limitations
-Reviews skew negative and are not representative of all users, the sample covers one month, one country and English reviews, and keyword tagging is approximate (about a third of 1-star reviews matched none of the 5 themes). I do not have Zepto's internal data, so the solution is a hypothesis to test. See `recommendation.md` section 8.
+Reviews skew negative and are not representative of all users, the sample covers one month and English reviews, and keyword tagging is approximate (about a third of 1-star reviews matched none of the 5 themes). I do not have Zepto's internal data, so the solution is a hypothesis to test. See `recommendation.md` section 8.
